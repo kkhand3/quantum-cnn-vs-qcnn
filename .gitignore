@@ -1,0 +1,25 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# R history (from R sessions)
+.Rhistory
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# Large data files
+*.csv
+*.h5
+*.pickle
